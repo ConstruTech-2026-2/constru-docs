@@ -1,0 +1,47 @@
+Hackathon
+
+Ideia 1 - Obra Inteligente (BrickTrail)
+
+Cadastro do empreendimento
+└─ Planta de construção
+└─ Custo estimado cadastrado ou gerado
+└─ Materiais a serem utilizados
+   └─ Quantidade de cada cadastrado ou estimado
+      pela planta
+   └─ Tipos de materiais e marcas (Repositório
+      de marcas API?)
+└─ Geração de relatório e acessos para os
+   funcionários da obra, para acompanhar
+   os materiais e custos
+└─ Registro de gastos e notas fiscais de compras
+   para extração de teste e preenchimento de
+   valores dos materiais (Por Whatsapp)
+└─ Acompanhamento em web por dashboard ou timeline
+   de vida da obra
+└─ Submenu de checklist com fluxo individual e
+   histórico e notificações
+   └─ Em momentos da obra imprime status de etapas
+      arbitrárias da obra por zonas
+   └─ Níveis de status dos itens com notificações de
+      itens críticos (Possui vários responsáveis com
+      visualização personalizada?)
+   └─ Geração de relatório com uma seção comparativa
+      ou não (Estimativa)
+
+
+Ideias:
+-Custo e simulação de instalação elétrica + hidráulica
+-Custo de terreno/IPTU
+-Custo de mão de obra
+-Custo do cimento + tijolo
+
+Gráficos:
+-Gráfico de 3 Linhas que mostra o custo médio +
+custo esperado + custo real, com o tempo para o
+usuário acompanhar a duração e gasto da obra
+-Gráfico de % de materiais/instalação/mão de obra
+gastos ao todo
+-Demais gráficos que o Isaac Mostrou que eu esqueci
+
+Extra:
+-Custo de gás
